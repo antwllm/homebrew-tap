@@ -1,7 +1,7 @@
 # Homebrew cask for Router for Claude.
 cask "router-for-claude" do
-  version "1.0.0"
-  sha256 "1b52ad5068aed40e3ee23f097faa94bc525f2f11021189908890a947073fed75"
+  version "1.1.0"
+  sha256 "aeda9de2b4e938cf0cd526e07cac0390ab0bb3a8a0dc875766e1261fc8fc0c3a"
 
   url "https://github.com/antwllm/claude-router/releases/download/v#{version}/Router-for-Claude-#{version}.dmg"
   name "Router for Claude"
