@@ -5,10 +5,10 @@ cask "router-for-claude" do
 
   url "https://github.com/antwllm/claude-router/releases/download/v#{version}/Router-for-Claude-#{version}.dmg"
   name "Router for Claude"
-  desc "Run several Claude Desktop instances and send sign-ins and claude:// links to the right one"
+  desc "Run several Claude Desktop instances, one per account"
   homepage "https://github.com/antwllm/claude-router"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Router for Claude.app"
   binary "#{appdir}/Router for Claude.app/Contents/MacOS/RouterForClaude", target: "router-for-claude"
