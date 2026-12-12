@@ -1,12 +1,12 @@
 # Homebrew cask for Router for Claude.
 cask "router-for-claude" do
-  version "1.2.0"
-  sha256 "4748e90c029dd6f98d2d22bca32ca0c3104116cb714d9dc8ba989518905b06c5"
+  version "1.3.0"
+  sha256 "40d185f30a568ba49b0372b6f3d264686740823a08d8393ccbfea8331a43c29a"
 
-  url "https://github.com/antwllm/claude-router/releases/download/v#{version}/Router-for-Claude-#{version}.dmg"
+  url "https://github.com/antwllm/router-for-claude/releases/download/v#{version}/Router-for-Claude-#{version}.dmg"
   name "Router for Claude"
   desc "Run several Claude Desktop instances, one per account"
-  homepage "https://github.com/antwllm/claude-router"
+  homepage "https://github.com/antwllm/router-for-claude"
 
   # The app updates itself from its menu (Check for Updates…): `brew upgrade` leaves it alone unless --greedy.
   auto_updates true
